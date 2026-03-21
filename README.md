@@ -7,6 +7,10 @@
 ![API Hosted](https://img.shields.io/badge/API-Render-purple)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
+## 🎥 Demo Video
+
+[![Watch Demo](https://img.youtube.com/vi/c3_Y3gSkp-Q/0.jpg)](https://youtu.be/c3_Y3gSkp-Q?si=PiGIoGar2iO57Nh7)
+
 A production-ready **Machine Learning powered loan approval prediction system** with **Android mobile integration and public REST API access**.
 
 ---
